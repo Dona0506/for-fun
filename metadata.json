@@ -1,0 +1,5 @@
+{
+  "name": "Neon Groove Snake",
+  "description": "A dark neon stylized React App that combines a Snake game with a built-in music player featuring 3 AI-generated synthwave tracks.",
+  "requestFramePermissions": []
+}

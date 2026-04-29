@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "JetBrains Mono", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .text-shadow-neon-cyan {
+    text-shadow: 0 0 5px rgba(34, 211, 238, 0.5), 0 0 15px rgba(34, 211, 238, 0.8);
+  }
+  .text-shadow-neon-fuchsia {
+    text-shadow: 0 0 5px rgba(217, 70, 239, 0.5), 0 0 15px rgba(217, 70, 239, 0.8);
+  }
+  .shadow-neon-cyan {
+    box-shadow: 0 0 5px rgba(34, 211, 238, 0.3), 0 0 20px rgba(34, 211, 238, 0.2);
+  }
+  .shadow-neon-fuchsia {
+    box-shadow: 0 0 5px rgba(217, 70, 239, 0.3), 0 0 20px rgba(217, 70, 239, 0.2);
+  }
+  .shadow-neon-lime {
+    box-shadow: 0 0 8px rgba(163, 230, 53, 0.6), 0 0 15px rgba(163, 230, 53, 0.4);
+  }
+  .shadow-neon-rose {
+    box-shadow: 0 0 10px rgba(244, 63, 94, 0.6), 0 0 20px rgba(244, 63, 94, 0.4);
+  }
+}
